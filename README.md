@@ -27,9 +27,12 @@ The API enables users to securely manage projects and tasks with role-based owne
 | ---------- | ----------------- |
 | FastAPI    | Backend Framework |
 | PostgreSQL | Database          |
+| SQLAlchemy | ORM               |
 | JWT        | Authentication    |
+| Pydantic   | Data Validation   |
 | Docker     | Containerization  |
 | Pytest     | API Testing       |
+| Uvicorn    | ASGI Server       |
 
 ---
 
